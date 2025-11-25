@@ -1,0 +1,66 @@
+enum TurnHandlingStrategy
+{
+    None = 0,
+    RandomTurnOrdering = 1,
+    SubmitFirstOrdering = 2,
+}
+
+singleton component TurnManagerSystemData
+{
+    array<AnimalClasses>[MAX_PLAYERS_INCLUDING_HOST] classByPlayer;
+    array<AimData>[MAX_PLAYERS_INCLUDING_HOST] aimByPlayer;
+    array<int>[MAX_PLAYERS_INCLUDING_HOST] turnsByPlayer;
+    
+    array<player_ref>[MAX_PLAYERS_INCLUDING_HOST] turnOrder;
+    int currentTurnOrderIndex;
+    
+    int currentSubmitOrderIndex;
+    
+    int turnsLeftBeforeVan;
+
+    int totalVanSeats;
+    
+    array<bool>[MAX_PLAYERS_INCLUDING_HOST] escapedPlayers;
+    bool escaping;
+    int turnsLeftToEscape;
+    
+    bool useLastTurnBoost;
+    
+    bool shouldDrawTrajectories;
+
+    HeistRound currentHeistRound;
+    
+    player_ref currentTraitor;
+    bool traitorRevealed;
+    
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<HeistRound> allHeistRounds;
+    
+    asset_ref<TurnManagerData> dataAsset;
+}
+
+struct HeistRound
+{
+    int roundNumber;
+    list<HeistTurn> playerTurns;
+}
+
+struct HeistTurn
+{
+    player_ref player;
+    
+    AnimalClasses animalClass;
+    
+    FP launchAngle;
+    FP launchForce;
+    
+    bool confirmed;
+    
+    bool playbackComplete;
+}
+
+struct AimData
+{
+    FP aimAngle;
+    FP power;
+}

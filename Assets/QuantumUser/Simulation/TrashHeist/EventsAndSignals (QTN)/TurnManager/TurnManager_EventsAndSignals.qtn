@@ -1,0 +1,99 @@
+//-----------CLASS-----------
+
+signal SetPlayerClass(player_ref player, AnimalClasses aClass);
+
+synced event OnPlayerClassChanged : PlayerEvent
+{
+    AnimalClasses newClass;
+}
+
+signal OnPlayerClassChanged(player_ref player, AnimalClasses newClass);
+
+synced event OnPlayerSelectedClassChanged : PlayerEvent
+{
+    AnimalClasses newClass;
+}
+
+signal OnPlayerSelectedClassChanged(player_ref player, AnimalClasses newClass);
+
+synced event OnAllPlayerClassesSelected
+{
+}
+
+signal OnAllPlayerClassesSelected();
+
+//--------LOCK-IN TURN-------
+
+signal LockInPlayerTurnData(player_ref player);
+
+synced event OnPlayerTurnDataLockedIn : PlayerEvent
+{
+}
+
+signal OnPlayerTurnDataLockedIn(player_ref player);
+
+//--------TURN ORDER---------
+
+signal OnTurnOrderShuffled();
+
+synced event OnTurnOrderShuffled
+{
+}
+
+//-------PLAYBACK TURN-------
+
+signal OnPlaybackTurn(HeistTurn turn);
+
+synced event OnPlaybackTurn
+{
+    HeistTurn turn;
+}
+
+signal OnTurnPlaybackComplete();
+
+synced event OnTurnPlaybackComplete
+{
+}
+
+//-----------ESCAPE----------
+
+signal OnPlayerEscaped(player_ref player);
+
+synced event OnPlayerEscaped : PlayerEvent
+{
+}
+
+synced event OnVanOutOfSeats
+{
+}
+
+signal OnPlayerGainedEscapeStar(player_ref player);
+
+synced event OnPlayerGainedEscapeStar : PlayerEvent
+{
+}
+
+//-----------TRAITOR---------
+
+signal OnTraitorActivated(player_ref traitor);
+
+synced event OnTraitorActivated
+{
+    player_ref traitor;
+}
+
+signal OnTraitorRevealed(player_ref traitor, player_ref hitPlayer);
+
+synced event OnTraitorRevealed
+{
+    player_ref traitor;
+    player_ref hitPlayer;
+}
+
+//------------RESET----------
+
+signal OnHeistRoundReset();
+
+synced event OnHeistRoundReset
+{
+}

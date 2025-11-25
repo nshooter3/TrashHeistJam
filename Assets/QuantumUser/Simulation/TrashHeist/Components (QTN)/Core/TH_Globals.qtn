@@ -1,0 +1,26 @@
+#define MAX_PLAYERS_INCLUDING_HOST 9
+#pragma max_players MAX_PLAYERS_INCLUDING_HOST
+
+global
+{
+    player_ref HostPlayerRef;
+    
+    player_ref GroupLeaderRef;
+    
+    array<entity_ref>[MAX_PLAYERS_INCLUDING_HOST] allPlayers;
+    
+    array<bool>[MAX_PLAYERS_INCLUDING_HOST] clientsReadiedUp;
+
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<player_ref> AllValidPlayerRefs;
+
+    entity_ref gameManager;
+    entity_ref turnManager;
+    entity_ref levelManager;
+    entity_ref objectiveManager;
+    entity_ref minigameManager;
+    entity_ref namingItemManager;
+    entity_ref statTrackingManager;
+    entity_ref abilityManager;
+}
+

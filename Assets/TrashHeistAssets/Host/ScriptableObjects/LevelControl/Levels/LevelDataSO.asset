@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 015bf260b21246a408b6f2414300b263, type: 3}
+  m_Name: LevelDataSO
+  m_EditorClassIdentifier: 
+  defaultLevel: {fileID: 11400000, guid: dfa836188cadafa469d2fd7a2e0e1ed2, type: 2}
+  THLevelByID:
+    serializedPairs:
+    - key: 999
+      value: {fileID: 11400000, guid: bf3f7e64f0d46ad4e950d547cd0ef585, type: 2}
+    - key: 1
+      value: {fileID: 11400000, guid: 00a8ef43361d08f4db74ee4b46fd81a6, type: 2}
+    - key: 2
+      value: {fileID: 11400000, guid: 65df1f76d6a45c4459a38e6d13db5d35, type: 2}
+    - key: 3
+      value: {fileID: 11400000, guid: 1e787a0a979eac74c9c0a19d0ff8b678, type: 2}
+    - key: 4
+      value: {fileID: 11400000, guid: 07d7a67e0d45c3343b692af5ec66aa5c, type: 2}
+    - key: 5
+      value: {fileID: 11400000, guid: 3f0ef5e5721af1b45b3b10d63f2ad07b, type: 2}
+    - key: 6
+      value: {fileID: 11400000, guid: 1efaddc7d90512f40b5632942e32f330, type: 2}
+    - key: 8
+      value: {fileID: 11400000, guid: 9bdf070e74aa5814d99439b4a8bc1f7e, type: 2}
+    - key: 9
+      value: {fileID: 11400000, guid: ea7a871d9ed6de24991acd4d68b869c6, type: 2}
+    - key: 10
+      value: {fileID: 11400000, guid: 83258ad381fef984bbb2d2064559ff9a, type: 2}
+    - key: 11
+      value: {fileID: 11400000, guid: 0baa4604101a0b047a69c19f8aeee50d, type: 2}
+    - key: 12
+      value: {fileID: 11400000, guid: 0740bb88566c4044c9008a89d5c92f41, type: 2}
+    - key: 13
+      value: {fileID: 11400000, guid: d696b59918d238144b5bc5e96a753587, type: 2}
+    - key: 14
+      value: {fileID: 11400000, guid: 8f2c46b32ec16044fbe61e525137297b, type: 2}
+    - key: 15
+      value: {fileID: 11400000, guid: 913f61b00ac517145ab0570eedc750ca, type: 2}
+    - key: 16
+      value: {fileID: 11400000, guid: 14ec5cde40664cd4bb3eb567e6f824fb, type: 2}
+    - key: 17
+      value: {fileID: 11400000, guid: 23a0ee2e59f00bf43adc0ffe3536fe8e, type: 2}
+    - key: 18
+      value: {fileID: 11400000, guid: 9b2db95b28a144f4897630aa878f36d6, type: 2}
+    - key: 19
+      value: {fileID: 11400000, guid: 2ec81a579611c4848a86eb94df924ff5, type: 2}
+    - key: 20
+      value: {fileID: 11400000, guid: 5ea1c1b57b0cb2f4c8883876e0c4bbe5, type: 2}
+    - key: 21
+      value: {fileID: 11400000, guid: b52408be0f280564b8d00dabee9dbe53, type: 2}

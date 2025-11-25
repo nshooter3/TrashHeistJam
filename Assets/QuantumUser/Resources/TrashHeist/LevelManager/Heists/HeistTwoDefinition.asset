@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd5445295427a74fa08738592bb4086, type: 3}
+  m_Name: HeistTwoDefinition
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/LevelManager/Heists/HeistTwoDefinition
+    Guid:
+      Value: 439718085924367492
+  heistID: 999
+  heistName: Heist Two
+  heistDescription: Test Heist Description
+  missions:
+  - {fileID: 11400000, guid: 938186b017e706a4c9eb15440191d96a, type: 2}
+  - {fileID: 11400000, guid: 5bfdef1d377c2fd469eb3536302b76c1, type: 2}
+  - {fileID: 11400000, guid: cb7562c39601a464fb4567fbf83dcb12, type: 2}

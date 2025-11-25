@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd5445295427a74fa08738592bb4086, type: 3}
+  m_Name: HeistOneDefinition
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/LevelManager/Heists/HeistOneDefinition
+    Guid:
+      Value: 479339153882562087
+  heistID: 999
+  heistName: Heist One
+  heistDescription: Test Heist Description
+  missions:
+  - {fileID: 11400000, guid: c300cfd8212fc774190cb7c4ffcc4333, type: 2}
+  - {fileID: 11400000, guid: 49a70aac82e6b48499b69873550a1a4e, type: 2}
+  - {fileID: 11400000, guid: d99a9f7365d222a47bb1d140c453b70a, type: 2}
+  - {fileID: 11400000, guid: e43060550824fcd4dbc482fa994f44c7, type: 2}

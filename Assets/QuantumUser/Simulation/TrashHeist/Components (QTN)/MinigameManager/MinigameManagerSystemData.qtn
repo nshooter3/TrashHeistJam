@@ -1,0 +1,59 @@
+enum MinigameTriggerType
+{
+    None = 0,
+    Wall = 1,
+    TrashBag = 2,
+    TrashCan = 3,
+}
+
+enum MinigameType
+{
+    None = 0,
+    SpeedTapSwipe = 1,
+    DexterityAim = 2,
+    PatternMatching = 3,
+    RiskReward = 4
+}
+
+enum TrashHeistMinigame
+{
+    None = 0,
+    
+    //Actual Minigames (1-99)
+    WallSafe = 1,
+    ScratchCamera = 2,
+    TapToEat = 3,
+    
+    //Debug Minigames
+    TEST_Minigame = 999
+}
+
+singleton component MinigameManagerSystemData
+{
+    bool inMinigame;
+    
+    MinigameSettings currentMinigame;
+    
+    array<bool>[MAX_PLAYERS_INCLUDING_HOST] playersCompletedMinigame;
+    array<FP>[MAX_PLAYERS_INCLUDING_HOST] minigameScoreByPlayer;
+    
+    asset_ref<MinigameManagerData> dataAsset;
+}
+
+struct MinigameSettings
+{
+    bool timedMinigame;
+    FrameTimer timerDelay;
+    FrameTimer countdownTimer;
+    FrameTimer minigameTimer;
+    
+    bool playThroughWholeTimer;
+    
+    TrashHeistMinigame currentMinigame;
+    
+    bool firstPlayerDoneFinishesMinigame;
+    
+    player_ref triggeringPlayer;
+    
+    int minigamePatternToMatch;
+}

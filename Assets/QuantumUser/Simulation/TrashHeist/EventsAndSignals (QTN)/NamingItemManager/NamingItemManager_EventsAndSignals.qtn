@@ -1,0 +1,51 @@
+//-------NAMING ITEM--------
+
+synced event OnPlayerNamedItem : PlayerEvent
+{
+	String itemName;
+	int itemIndex;
+	int itemEnum;
+
+}
+
+signal OnPlayerNamedItem(player_ref Player, String itemName, int itemIndex, int itemEnum);
+
+
+synced event OnNamingItemComplete
+{
+}
+
+signal OnNamingItemComplete();
+
+synced event OnShowNextItem : PlayerEvent
+{
+	TrashHeistNamingItem item;
+}
+
+signal OnShowNextItem(player_ref Player, TrashHeistNamingItem item);
+
+synced event OnShowFirstItem : PlayerEvent
+{
+    TrashHeistNamingItem item;
+}
+
+signal OnShowFirstItem(player_ref Player, TrashHeistNamingItem item);
+
+synced event OnNamingItemCountdownStart
+{
+}
+
+signal OnNamingItemCountdownStart();
+
+synced event OnNamingItemCountdownEnd
+{
+}
+
+signal OnNamingItemCountdownEnd();
+
+synced event OnNoMoreItemsAvailable : PlayerEvent
+{
+
+}
+
+signal OnNoMoreItemsAvailable(player_ref Player);

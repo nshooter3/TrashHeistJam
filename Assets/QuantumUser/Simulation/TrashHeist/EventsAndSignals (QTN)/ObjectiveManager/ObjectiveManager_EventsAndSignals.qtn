@@ -1,0 +1,38 @@
+//--------OBJECTIVES---------
+
+synced event OnPlayerTriggerObjective : PlayerEvent
+{
+}
+
+signal OnPlayerTriggerObjective(player_ref player);
+
+synced event OnPlayerCompleteObjective : PlayerEvent
+{
+}
+
+signal OnPlayerCompleteObjective(player_ref player);
+
+synced event OnAllObjectivesComplete
+{
+}
+
+synced event UpdateTotalSeatsInVanEvent
+{
+    int totalSeatsInVan;
+}
+
+signal UpdateTotalSeatsInVanSignal(int totalSeatsInVan);
+
+signal OnAllObjectivesComplete();
+
+//---------STEALING----------
+
+signal StealObjectiveFromPlayer(player_ref gainingPlayer, player_ref losingPlayer);
+
+synced event OnPlayerStoleObjective
+{
+    player_ref gainingPlayer;
+    player_ref losingPlayer;
+}
+
+signal OnPlayerStoleObjective(player_ref gainingPlayer, player_ref losingPlayer);

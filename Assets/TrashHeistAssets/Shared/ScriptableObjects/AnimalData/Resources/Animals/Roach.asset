@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86e4907c52d5d07429d14c661bc2e3f6, type: 3}
+  m_Name: Roach
+  m_EditorClassIdentifier: Assembly-CSharp::Shared_AnimalArt
+  avatarSprite: {fileID: 21300000, guid: 18ee029fd70d18f459c48d22953e69ce, type: 3}
+  happySprite: {fileID: 21300000, guid: 6027657f4f8e4c04da4ec8b701db86dc, type: 3}
+  hurtSprite: {fileID: 21300000, guid: ec03a566216e7b84d8970214056995b9, type: 3}
+  evilSprite: {fileID: 21300000, guid: dd3997674d1b4814ea3ecec339aebc28, type: 3}

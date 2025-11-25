@@ -1,0 +1,82 @@
+enum TrashHeistHeist
+{
+    None = 0,
+        
+    //Actual Heists (1-99)
+    
+    
+    //Debug Heists
+    TEST_Heist = 999
+}
+
+enum TrashHeistMission
+{
+    None = 0,
+    
+    //Actual Missions (1-99)
+    
+    
+    //Debug Missions
+    TEST_Mission = 999
+}
+
+enum TrashHeistLevel
+{
+    None = 0,
+    
+    //Actual Levels (1-99)
+    TheAlley = 1,
+
+    TheP = 2,
+
+    ThePrison = 3,
+    
+    MovingDay = 4,
+    
+    GasStation = 5,
+    
+    NewHome = 6,
+
+    NextLevelA = 7,
+
+    NextLevelB = 8,
+
+    NextLevelC = 9,
+
+    TestLevel_Jim = 10,
+
+    TestLevel_Zoey = 11,
+
+    TestLevel_Eric = 12,
+
+    TestLevel_Ian = 13,
+
+    TestLevel_Zack = 14,
+
+    TestLevel_Dylan = 15,
+
+    TestLevel_Thuan = 16,
+
+    TestLevel_Jacob = 17,
+
+    TestLevel_Ari = 18,
+    
+    TestLevel_Adrian = 19,
+
+    TestLevel_Oliver = 20,
+
+    Museum = 21,
+
+    //Debug Levels
+    TEST_Level = 999
+}
+
+singleton component LevelManagerSystemData
+{
+    asset_ref<HeistDefinitionAsset> selectedHeist;
+    int heistMissionsCompleted;
+
+    asset_ref<LevelManagerData> dataAsset;
+
+    bool justCompletedLastMission;
+}

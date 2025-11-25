@@ -1,0 +1,24 @@
+Creating An Interactable
+-------------------------
+
+1. 	Add the object type to the THInteractables 
+	enum in BaseInteractableObject
+
+2.	Add interactable type to the interactablesByClass
+	dictionary on AnimalDataSO
+
+3.	Make Prefab Variant of BaseInteractableObject
+
+4.	Create a script that extends Host_BaseInteractableObject
+
+5.	Remove Host_BaseInteractableObject script on the
+	root object and replace with the one that inherits
+	from it (from above)
+
+6. 	Change the model in the first child object
+
+7. 	Change the collider in the second child object
+
+8. 	Change the trigger in the third child object
+
+9.	Rename prefab variant to correct name

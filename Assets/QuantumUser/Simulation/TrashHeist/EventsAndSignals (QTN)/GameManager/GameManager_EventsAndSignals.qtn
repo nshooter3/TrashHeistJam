@@ -1,0 +1,74 @@
+//---------GAME STATE--------
+
+signal TryChangeGameState(TrashHeistGameState newState);
+
+synced event OnGameStateChanged
+{
+    TrashHeistGameState newState;
+}
+
+signal OnGameStateChanged(TrashHeistGameState newState);
+
+//---------GAME FLOW---------
+
+signal TryStartGame(player_ref callingPlayer);
+
+synced event OnGameStarted
+{
+}
+
+signal OnGameStarted();
+
+//------HOST CONNECTION------
+
+synced event OnHostRegistered : PlayerEvent
+{
+}
+
+signal OnHostRegistered(player_ref host);
+
+synced event OnHostDeregistered
+{
+}
+
+signal OnHostDeregistered();
+
+//---GROUP LEADER CONNECTION---
+
+synced event OnGroupLeaderRegistered : PlayerEvent
+{
+}
+
+signal OnGroupLeaderRegistered(player_ref groupLeader);
+
+synced event OnGroupLeaderDeregistered
+{
+}
+
+signal OnGroupLeaderDeregistered();
+
+//-----PLAYER CONNECTION-----
+
+synced event OnPlayerRegistered : PlayerEvent
+{ 
+}
+
+signal OnPlayerRegistered(player_ref player);
+
+synced event OnPlayerDeregistered : PlayerEvent
+{ 
+}
+
+signal OnPlayerDeregistered(player_ref player);
+
+//------------MAP------------
+
+signal TryChangeMap(asset_ref<Map> map);
+
+//-----GAME SCENE LOADED-----
+
+synced event OnAllPlayersLoadedGameScene
+{
+}
+
+signal OnAllPlayersLoadedGameScene();

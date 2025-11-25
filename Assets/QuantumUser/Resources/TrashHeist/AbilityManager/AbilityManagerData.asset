@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b236cb5fb279394aabd2d3c5f2579be, type: 3}
+  m_Name: AbilityManagerData
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/AbilityManager/AbilityManagerData
+    Guid:
+      Value: 302335757430528969
+  allAbilities:
+  - {fileID: 11400000, guid: 04d830470fa18794d8e95dee134ad30f, type: 2}
+  - {fileID: 11400000, guid: 3a4110155073e274ea194118cf6e55ec, type: 2}
+  - {fileID: 11400000, guid: ac4e7f629a11eec4f8329d2fdb04c8f6, type: 2}
+  - {fileID: 11400000, guid: 2cb93f2f0e79ab14598cda201e68b600, type: 2}
+  - {fileID: 11400000, guid: 1761d1918284d5d48b4ef47d1d56fd8a, type: 2}
+  - {fileID: 11400000, guid: cce01dd1118e2014297823c16ba4a46a, type: 2}
+  - {fileID: 11400000, guid: 4461c729b0c5a0943b6063dd9dc18c9e, type: 2}
+  - {fileID: 11400000, guid: 22b917eac0568f947b8ae2c48a6553c4, type: 2}
+  - {fileID: 11400000, guid: 351a9c828dc338540a38fce4aecfaf7b, type: 2}
+  canTriggerAbility: 0

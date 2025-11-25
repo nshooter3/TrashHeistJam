@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eda15fda7b1f8fc4fb01a0e4a3032bad, type: 3}
+  m_Name: TestMinigameDefinition
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/Minigames/MinigameDefinitions/TestMinigameDefinition
+    Guid:
+      Value: 290110003885202354
+  minigameID: 999
+  firstPlayerDoneFinishesMinigame: 0
+  timed: 1
+  timerStartDelay:
+    RawValue: 0
+  countdownTime:
+    RawValue: 0
+  minigameTime:
+    RawValue: 655360
+  playThroughEntireTimer: 0

@@ -1,0 +1,14 @@
+struct PlayerScore
+{
+    player_ref player;
+    int score;
+    int totalTurns;
+} 
+
+singleton component ObjectiveManagerSystemData
+{
+    array<int>[MAX_PLAYERS_INCLUDING_HOST] totalObjectivesByPlayer;
+    array<int>[MAX_PLAYERS_INCLUDING_HOST] levelObjectivesByPlayer;
+    
+    asset_ref<ObjectiveManagerData> dataAsset;
+}

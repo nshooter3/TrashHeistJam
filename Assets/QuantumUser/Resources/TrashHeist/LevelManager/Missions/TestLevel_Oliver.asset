@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f94b382d373ea6941b81e6f0226a8211, type: 3}
+  m_Name: TestLevel_Oliver
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/LevelManager/Missions/TestLevel_Oliver
+    Guid:
+      Value: 362083975469550398
+  missionID: 999
+  missionName: Level 1-1
+  missionDescription: "Don\u2019t Pet The Stray"
+  missionLevel: 20
+  numberOfObjectivesToStartEscape: 999
+  numberOfMinigames: 0
+  numberOfTurnsToStartEscape: 8
+  numberOfTurnsToEscape: 10
+  canActivateTraitor: 1
+  showRoundNumbers: 0
+  numberOfTurnsToActivateTraitor: 2

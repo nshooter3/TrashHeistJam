@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac4b4010e06969a489d6a7dddb0e9200, type: 3}
+  m_Name: Flight
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/AbilityManager/Abilities/Flight
+    Guid:
+      Value: 436576603443360217
+  abilityName: Flight
+  abilityDescription: Fly over obstacles
+  showOncePerHeist: 1
+  maxStacks: 1
+  abilityIcon: {fileID: 21300000, guid: b023b3aeb54c35b47aa305c26864f220, type: 3}
+  ownerFlightEffect: {fileID: 11400000, guid: 60fddf60bf908304fbfff22225d2f89e, type: 2}

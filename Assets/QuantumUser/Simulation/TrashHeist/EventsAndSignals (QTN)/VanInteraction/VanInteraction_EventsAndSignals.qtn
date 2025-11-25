@@ -1,0 +1,17 @@
+// ------- VAN INTERACTION --------
+
+synced event OnPlayerInteracted : PlayerEvent 
+{
+	VanInteractionType interactionType;
+}
+
+signal OnPlayerInteracted(player_ref Player, VanInteractionType interactionType);
+
+enum VanInteractionType 
+{
+	None = 0,
+
+	Honk = 1,
+	FlashLights = 2,
+	Jump = 3
+}

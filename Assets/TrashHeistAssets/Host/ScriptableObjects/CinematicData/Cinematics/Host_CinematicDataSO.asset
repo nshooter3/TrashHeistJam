@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cab723a4fa30a7c41a7ecd80fe0e174c, type: 3}
+  m_Name: Host_CinematicDataSO
+  m_EditorClassIdentifier: 
+  heistCinematicsByID:
+    serializedPairs:
+    - key: 999
+      value:
+        video: {fileID: 32900000, guid: ba04b2d0aa0e1624ab869b30afea05dc, type: 3}
+  missionCinematicsByID:
+    serializedPairs:
+    - key: 999
+      value:
+        video: {fileID: 32900000, guid: 8f702996f96eab54bb5f4875ada98b15, type: 3}
+  storyCinematicsByID:
+    serializedPairs:
+    - key: 1
+      value:
+        topVideo: {fileID: 32900000, guid: 7a4804e04b232b347b604c66db3dc8f4, type: 3}
+        bottomVideo: {fileID: 32900000, guid: 152d8b880ea6a7043ac113e2ab515310, type: 3}
+        firstVideoStartDelay: 0
+        delayBetweenVideos: 0
+        timeToHoldEndPopup: 1
+        popupsRequiredBeforeThis: 
+    - key: 2
+      value:
+        topVideo: {fileID: 32900000, guid: a31b3108d9e9a8d45b015c3eb0168fb9, type: 3}
+        bottomVideo: {fileID: 32900000, guid: c40e70c2299e0ae4aaa892fd668247bd, type: 3}
+        firstVideoStartDelay: 0
+        delayBetweenVideos: 0
+        timeToHoldEndPopup: 0
+        popupsRequiredBeforeThis: 01000000
+    - key: 3
+      value:
+        topVideo: {fileID: 32900000, guid: 4f70b3f5c5aec4c4aaea753244464403, type: 3}
+        bottomVideo: {fileID: 32900000, guid: 6a7ef91622a4ffd4d86aeb268a4550dd, type: 3}
+        firstVideoStartDelay: 1
+        delayBetweenVideos: 1
+        timeToHoldEndPopup: 0
+        popupsRequiredBeforeThis: 0100000002000000
+    - key: 4
+      value:
+        topVideo: {fileID: 0}
+        bottomVideo: {fileID: 0}
+        firstVideoStartDelay: 0
+        delayBetweenVideos: 0
+        timeToHoldEndPopup: 0
+        popupsRequiredBeforeThis: 
+    - key: 5
+      value:
+        topVideo: {fileID: 0}
+        bottomVideo: {fileID: 0}
+        firstVideoStartDelay: 0
+        delayBetweenVideos: 0
+        timeToHoldEndPopup: 0
+        popupsRequiredBeforeThis: 04000000
+    - key: 6
+      value:
+        topVideo: {fileID: 0}
+        bottomVideo: {fileID: 0}
+        firstVideoStartDelay: 0
+        delayBetweenVideos: 0
+        timeToHoldEndPopup: 0
+        popupsRequiredBeforeThis: 0400000005000000

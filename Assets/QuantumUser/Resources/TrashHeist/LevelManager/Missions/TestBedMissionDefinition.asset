@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f94b382d373ea6941b81e6f0226a8211, type: 3}
+  m_Name: TestBedMissionDefinition
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/LevelManager/Missions/TestBedMissionDefinition
+    Guid:
+      Value: 491452528931790785
+  missionID: 999
+  missionName: TestBed
+  missionDescription: Reach For The Stars
+  missionLevel: 8
+  numberOfObjectivesToStartEscape: 15
+  numberOfMinigames: 0
+  numberOfTurnsToStartEscape: 4
+  numberOfTurnsToEscape: 3
+  seatsAvailableInTheVan: 5
+  canActivateTraitor: 1
+  showRoundNumbers: 0
+  numberOfTurnsToActivateTraitor: 2

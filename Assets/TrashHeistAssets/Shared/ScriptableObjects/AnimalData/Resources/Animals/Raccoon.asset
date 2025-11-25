@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86e4907c52d5d07429d14c661bc2e3f6, type: 3}
+  m_Name: Raccoon
+  m_EditorClassIdentifier: Assembly-CSharp::Shared_AnimalArt
+  avatarSprite: {fileID: 21300000, guid: c2f0571a3d7849e469c0596c31ed6426, type: 3}
+  happySprite: {fileID: 21300000, guid: b79c0307a352ef74097e1725ec800d14, type: 3}
+  hurtSprite: {fileID: 21300000, guid: 4b61381f9eb74ec41a647aa504e73aa9, type: 3}
+  evilSprite: {fileID: 21300000, guid: 3fb358210da34304693c832f07e4d5d4, type: 3}

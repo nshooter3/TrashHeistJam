@@ -1,0 +1,21 @@
+struct AbilityHistory
+{
+    list<asset_ref<Ability>> abilities;
+}
+
+singleton component AbilityManagerSystemData
+{
+	array<asset_ref<Ability>>[MAX_PLAYERS_INCLUDING_HOST] abilityByPlayer;
+
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<asset_ref<Ability>> allAbilities;
+
+	// cumulative picks across the heist, one list per player
+	array<AbilityHistory>[MAX_PLAYERS_INCLUDING_HOST] abilityHistoryByPlayer;
+
+	// global per-heist list of non-stackables that have already been offered
+	[AllocateOnComponentAdded, FreeOnComponentRemoved]
+	list<asset_ref<Ability>> shownOnceAbilities;
+
+	asset_ref<AbilityManagerData> dataAsset;
+}

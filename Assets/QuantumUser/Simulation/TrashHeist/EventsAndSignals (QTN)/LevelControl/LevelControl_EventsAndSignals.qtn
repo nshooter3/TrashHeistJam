@@ -1,0 +1,53 @@
+//-------MISSION LOADED------
+
+synced event OnMissionLoaded
+{
+}
+
+signal OnMissionLoaded();
+
+//-----------INTROS----------
+
+synced event OnHeistIntroComplete
+{
+    TrashHeistHeist heist;
+}
+
+signal OnHeistIntroComplete(TrashHeistHeist heist);
+
+synced event OnMissionIntroComplete
+{
+    TrashHeistMission mission;
+}
+
+signal OnMissionIntroComplete(TrashHeistMission mission);
+
+//---------COMPLETION--------
+
+signal CompleteMission();
+
+synced event OnMissionCompleted
+{
+}
+
+signal OnMissionCompleted();
+
+//------REWARD SEQUENCES-----
+
+synced event OnRoundResultsSequenceComplete
+{
+}
+
+signal OnRoundResultsSequenceComplete();
+
+synced event OnMissionResultsSequenceComplete
+{
+}
+
+signal OnMissionResultsSequenceComplete();
+
+synced event OnHeistResultsSequenceComplete
+{
+}
+
+signal OnHeistResultsSequenceComplete();

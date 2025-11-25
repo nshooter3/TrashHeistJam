@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86e4907c52d5d07429d14c661bc2e3f6, type: 3}
+  m_Name: Opossum
+  m_EditorClassIdentifier: Assembly-CSharp::Shared_AnimalArt
+  avatarSprite: {fileID: 21300000, guid: d361b903d4df8854f98bcc0994b72ce6, type: 3}
+  happySprite: {fileID: 21300000, guid: a72218e7c0199de468f40ec9dfdd6fb5, type: 3}
+  hurtSprite: {fileID: 21300000, guid: 75a2f6a6577575744be4aa83d0649adb, type: 3}
+  evilSprite: {fileID: 21300000, guid: 43843dfe85a094640a03b1d7d93708a9, type: 3}

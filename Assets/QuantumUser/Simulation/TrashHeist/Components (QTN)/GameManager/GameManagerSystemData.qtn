@@ -1,0 +1,53 @@
+enum TrashHeistGameState
+{
+    None = 0,
+
+    //Waiting Room
+    WaitingRoom = 1,            //wait for players to join
+    
+    //Pre-Heist Steps (10-19)
+    DecideCharacter = 30,       //choose character (once per level)
+    LevelSelect = 10,           //choose heist to play (random selection for now)
+
+    //Naming Item 
+    NamingItem = 15, 
+    
+    //Heist Intro Steps (20-29)
+    Heist = 20,                 //transition into heist
+    HeistIntro = 21,            //intro cinematic/fanfare for the entire heist
+    LoadMission = 22,           //load mission level
+    MissionIntro = 23,          //intro cinematic/fanfare for a single mission
+    
+    //Heist Execution Steps (30-39)
+    DecideAbility = 29,        //choose ability (once per mission)
+    DecideTurn = 31,            //choose aim and power / confirm action
+    HeistPlayback = 32,         //watch last turn
+    ShowRoundsLeft = 33,        //show how many rounds are left
+    
+    //Heist Result Steps (40-49)
+    RoundResults = 40,          //results for a single round of playback
+    MissionResults = 41,        //results for a whole mission
+    HeistResults = 42,          //results for an entire heist
+    
+    //Temp/Demo (90-99)
+    DemoComplete = 90,          //restart game here
+    
+    //Misc (99+)
+    Paused = 99
+}
+
+singleton component GameManagerSystemData
+{
+    TimedStateSettings currentState;
+    TrashHeistGameState previousState;
+    
+    asset_ref<GameManagerData> dataAsset;
+}
+
+struct TimedStateSettings
+{
+    TrashHeistGameState state;
+    bool timedState;
+    FrameTimer stateTime;
+    TrashHeistGameState nextState;
+}

@@ -1,0 +1,17 @@
+enum AnimalClasses
+{
+    None = 0,
+
+    Lockpick = 1,
+    Muscle = 2,
+    Wildcard = 3,
+    Hacker = 4,
+    Scout = 5,
+    
+    DEBUG = 999
+}
+
+component PlayerLink
+{
+    player_ref player;
+}

@@ -1,0 +1,10 @@
+//---------PLAYER CONTROLS--------
+
+signal TryLaunchRaccoon(player_ref launchingPlayer);
+
+synced event OnRaccoonLaunched : PlayerEvent
+{
+    int spawnLocation;
+}
+
+signal OnRaccoonLaunched(player_ref launchingPlayer, int spawnLocation);

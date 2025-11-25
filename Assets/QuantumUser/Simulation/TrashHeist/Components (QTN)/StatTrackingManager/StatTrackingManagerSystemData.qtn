@@ -1,0 +1,12 @@
+singleton component StatTrackingManagerSystemData
+{
+	asset_ref<StatTrackingManagerData> dataAsset;
+
+	array<int>[MAX_PLAYERS_INCLUDING_HOST] heistStarsCollectedByPlayer;
+
+	array<int>[MAX_PLAYERS_INCLUDING_HOST] minigamesCompletedByPlayer;
+
+	int totalHeistStarsInCurrentHeist;
+
+	int totalMinigamesInCurrentHeist;
+}

@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6583c70c202461498e2783afd700007, type: 3}
+  m_Name: Shared_AnimalDataSO
+  m_EditorClassIdentifier: 
+  isExtantInstance: 1
+  animalDataByClass:
+    serializedPairs:
+    - key: 1
+      value:
+        className: The Raccoon
+        classDescription: Steals Stars From Near-Miss Players
+        speed: 7
+        strength: 500
+        defense: 8000
+    - key: 2
+      value:
+        className: The Opossum
+        classDescription: "Can\u2019t Be Moved or Robbed"
+        speed: 6
+        strength: 10000
+        defense: 9000
+    - key: 3
+      value:
+        className: The Roach
+        classDescription: Clones When Hitting Objects
+        speed: 5
+        strength: 1
+        defense: 1
+    - key: 4
+      value:
+        className: The Rat
+        classDescription: Speedster
+        speed: 10
+        strength: 100
+        defense: 6000
+    - key: 999
+      value:
+        className: DEBUG
+        classDescription: DO ALL THE THINGS
+        speed: 10
+        strength: 10
+        defense: 10
+    - key: 5
+      value:
+        className: The Bird
+        classDescription: Fly Over Obstacles
+        speed: 8
+        strength: 100
+        defense: 4000
+  animalArtByClass:
+    serializedPairs:
+    - key: 1
+      value: {fileID: 11400000, guid: 37ec4d49ce4c09e42a9103c444f7568f, type: 2}
+    - key: 2
+      value: {fileID: 11400000, guid: f75080da426200a488d1c88e4fd87ee3, type: 2}
+    - key: 3
+      value: {fileID: 11400000, guid: 3d732bf21e7cbc04eac02917e751ec05, type: 2}
+    - key: 4
+      value: {fileID: 11400000, guid: 2f8f9947a127f5e48a30800c080eda5e, type: 2}
+    - key: 999
+      value: {fileID: 11400000, guid: 17d107c70d104c84995eddbc65ee92c2, type: 2}
+    - key: 5
+      value: {fileID: 11400000, guid: d6dcc6c7859a634478f87205691b0acc, type: 2}

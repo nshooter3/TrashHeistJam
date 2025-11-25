@@ -1,0 +1,120 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ShoppingCart01_Mat
+  m_Shader: {fileID: -6465566751694194690, guid: b93bcf2ee73d6404aa0aebbb761c4c4c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _ALPHATEST_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Alpha_Bleed_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Alpha_Shape_Texture:
+        m_Texture: {fileID: 2800000, guid: df58356ed961cbb4d9a873706c316e84, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseColor_Texture:
+        m_Texture: {fileID: 2800000, guid: 106f7f4ce985f5642a87b17d82b30f11, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2DLOD_c9bb0f000e9748a3865f437856d595c0_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: c5907e21d84958947b66134e12739dc1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ScreenSpace_Texture:
+        m_Texture: {fileID: 2800000, guid: 230c2b4726aae5644aa4e14a2c0a908e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 1
+    - _AlphaToMask: 0
+    - _Alpha_Bleed_Tiling: 1
+    - _Alpha_Shape_Tiling: 1
+    - _Blend: 0
+    - _CastShadows: 1
+    - _Cull: 0
+    - _Debug_vertex_Colors: 0
+    - _DstBlend: 10
+    - _Halftone_Shift_Edge: 1.9
+    - _Lambertian_Shading_Contrast: 1
+    - _Lambertian_Shading_Wrap_Value: 0.5
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Repetition_Multiplier: 3
+    - _Rotate_Lambertian_Shading_Source: 0
+    - _ScreenSpace_Scrolling_Tex_Contrast: 1
+    - _ScreenSpace_Scrolling_Tex_Power: 1
+    - _ScreenSpace_Scrolling_Tex_Scroll_Frequency: 0.75
+    - _ScreenSpace_Scrolling_Tex_Tiling: 1
+    - _SrcBlend: 5
+    - _Surface: 1
+    - _Transparency_Base_Alpha: 1
+    - _Transparency_Fresnel_Contrast: 5
+    - _Transparency_Fresnel_Contribution: 0.65
+    - _Transparency_Fresnel_Power: 1.65
+    - _Transparency_Fresnel_Rotation: 165
+    - _Two_Way_Lambertian_Shading_Strength: 0
+    - _VC_B_Channel_Mask_Contrib: 1
+    - _VC_G_Channel_Mask_Contrib: 1
+    - _VC_R_Channel_Mask_Contrib: 1
+    - _Vertex_JItter_Size: 1
+    - _Vertex_Jitter_Strength: 0.065
+    - _ZTest: 4
+    - _ZWrite: 1
+    - _ZWriteControl: 1
+    m_Colors:
+    - _Additional_Lights_Shadow_Color_Alpha_is_Intensity: {r: 1, g: 0, b: 0, a: 0.8862745}
+    - _BaseColor_Mult_Color_Alpha_is_Intensity: {r: 0.84400004, g: 0.76039624, b: 0.76039624, a: 0}
+    - _Lambertian_Shading_Color_Alpha_is_Intensity: {r: 0, g: 0, b: 0, a: 0.5019608}
+    - _Main_Light_Color_Alpha_is_Intensity: {r: 0, g: 0, b: 0, a: 0.5019608}
+    - _ScreenSpace_Scrolling_Tex_Color_Opacity_Included: {r: 0, g: 0, b: 0, a: 0.3490196}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &4997512066849881948
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9

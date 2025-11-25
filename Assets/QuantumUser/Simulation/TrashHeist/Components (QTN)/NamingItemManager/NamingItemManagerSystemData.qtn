@@ -1,0 +1,49 @@
+singleton component NamingItemManagerSystemData
+{
+    asset_ref<NamingItemManagerData> dataAsset;
+
+    // players that have submitted all names
+    array<bool>[MAX_PLAYERS_INCLUDING_HOST] currentlyNamingItem;
+
+    FrameTimer timeLeftToName;
+
+    FrameTimer countdownToNamingStart;
+
+    // global items that have been shuffled, int = enum
+    [AllocateOnComponentAdded, FreeOnComponentRemoved]
+    list<TrashHeistNamingItem> allItems;
+
+    // to index the above dictionary for current item
+    int currentItemIndex;
+
+    bool canTriggerNamingItem;
+}
+
+enum TrashHeistNamingItem
+{
+    None = 0,
+
+    AlarmClock = 1,
+    Balloon = 2,
+    Basketball = 3,
+    Camera = 4,
+    CoffeePot = 5,
+    ElectricBill = 6,
+    GardenGlove = 7, 
+    HairDryer = 8,
+    Hose = 9, 
+    Icecream = 10,
+    LitterBox = 11,
+    Mailbox = 12,
+    Mirror = 13,
+    PaintRoller = 14,
+    PlasticRings = 15,
+    Plushie = 16,
+    Slippers = 17,
+    Tab = 18, 
+    TakeoutMenu = 19,
+    Toothpaste = 20,
+    TurtleShell = 21,
+    Umbrella = 22,
+    Mouthwash = 23
+}

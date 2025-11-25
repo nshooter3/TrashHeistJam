@@ -1,0 +1,41 @@
+//---------MINIGAME----------
+
+signal TriggerMinigame(PlayerRef player, MinigameDefinitionAsset minigameAsset);
+
+synced event OnMinigameStarted
+{
+    TrashHeistMinigame minigame;
+}
+
+signal OnMinigameStarted(TrashHeistMinigame minigame);
+
+synced event OnMinigameCountdownStart
+{
+    TrashHeistMinigame minigame;
+}
+
+synced event OnMinigameStartPlay{}
+
+synced event OnMinigameFinished
+{
+    bool success;
+    PlayerRef winningPlayer;
+    FP winningScore;
+}
+
+signal OnMinigameFinished(bool success, PlayerRef winningPlayer, FP winningScore);
+
+//------PLAYER MINIGAME------
+
+synced event OnPlayerMinigameScoreChanged : PlayerEvent
+{
+    FP change;
+}
+
+signal OnPlayerMinigameScoreChanged(player_ref player, FP change);
+
+synced event OnPlayerCompleteMinigame : PlayerEvent
+{
+}
+
+signal OnPlayerCompleteMinigame(player_ref player);

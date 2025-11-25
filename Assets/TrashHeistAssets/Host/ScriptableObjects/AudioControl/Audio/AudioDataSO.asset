@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 295efa39b31e41e4bb8b6da6e43532b3, type: 3}
+  m_Name: AudioDataSO
+  m_EditorClassIdentifier: 
+  defaultAudioPlayerSettings: {fileID: 11400000, guid: 4eb2a13128a73704b9224123ce2c918f, type: 2}
+  THAudioByID:
+    serializedPairs:
+    - key: DEFAULT
+      value: {fileID: 11400000, guid: 4eb2a13128a73704b9224123ce2c918f, type: 2}
+    - key: TEST
+      value: {fileID: 11400000, guid: 447c7c9152edc8b4b9d4cf4b6d56f9e7, type: 2}
+    - key: SELECTION
+      value: {fileID: 11400000, guid: a36288b825a609944be1f4412f4723e9, type: 2}
+    - key: PLANNING
+      value: {fileID: 11400000, guid: a153df73f6918674bbe02a9a34e8caa2, type: 2}
+    - key: GAMEPLAY
+      value: {fileID: 11400000, guid: c3f197fdc4a04994bb5e25fd697dc7c8, type: 2}
+    - key: ESCAPEVO
+      value: {fileID: 11400000, guid: de06f62a05070cf499b0f65f2f274e19, type: 2}
+    - key: COLLECTSTAR
+      value: {fileID: 11400000, guid: 8ad768661221c954db6c062d2db67177, type: 2}
+    - key: IMPACTA
+      value: {fileID: 11400000, guid: bf424cb18cba2c149a3d54acce950e1c, type: 2}
+    - key: IMPACTB
+      value: {fileID: 11400000, guid: b81b35c7d7ff117478148630c38831bc, type: 2}
+    - key: IMPACTC
+      value: {fileID: 11400000, guid: df6f6c7ab2eac2b489769899cf5d4527, type: 2}
+    - key: IMPACTD
+      value: {fileID: 11400000, guid: e144c8cf3b66a6b459895e648afac77c, type: 2}
+    - key: IMPACTE
+      value: {fileID: 11400000, guid: 351d6ab57440e6446a65488998e60cd1, type: 2}
+    - key: IMPACTF
+      value: {fileID: 11400000, guid: 8e5cdf9f8a0057a4691c33d8c2919a8d, type: 2}
+    - key: IMPACTG
+      value: {fileID: 11400000, guid: c079ee05b6d1f73418d5d14779655d31, type: 2}
+    - key: IMPACTH
+      value: {fileID: 11400000, guid: 67d4d229e74b3f141ab02c3ea7df8e05, type: 2}
+    - key: FOOTSTEP13A
+      value: {fileID: 11400000, guid: f0a2da5ca78534549a39d71401793b12, type: 2}
+    - key: FOOTSTEP13B
+      value: {fileID: 11400000, guid: 65f1757b0916e7f4888a79d45b315a8a, type: 2}
+    - key: MISSIONCOMPLETEVO
+      value: {fileID: 11400000, guid: 5fae9e724f69b194691e6c39d3ef54d6, type: 2}
+    - key: PICKYOURCHARACTERVO
+      value: {fileID: 11400000, guid: 47569c9c3299f5949851a1448ab077dd, type: 2}
+    - key: TRAITORREVEALEDVO
+      value: {fileID: 11400000, guid: 83d01fd4d92a66a40993c1411e2f103a, type: 2}
+    - key: GETSTARSVO
+      value: {fileID: 11400000, guid: d07104c6532269041a15f0a294e1699c, type: 2}
+    - key: COUNTDOWN1
+      value: {fileID: 11400000, guid: ebcb1d822ddd4e64b9fe24cceedeec25, type: 2}
+    - key: COUNTDOWN2
+      value: {fileID: 11400000, guid: 5a308c46b312b52489d98fa59f875bc5, type: 2}
+    - key: COUNTDOWN3
+      value: {fileID: 11400000, guid: 9c625c8caec7b0d45872ba4ca72516a9, type: 2}
+    - key: COUNTDOWN4
+      value: {fileID: 11400000, guid: 9648f2c8c9d306d4bb1873c8b03e3eb3, type: 2}
+    - key: COUNTDOWN5
+      value: {fileID: 11400000, guid: 85cf9b160adbb104fa65caaf30f1f78d, type: 2}
+    - key: TIMESUP
+      value: {fileID: 11400000, guid: a6190c6f0d5b1d04d83395c672e7770d, type: 2}
+    - key: BARK1
+      value: {fileID: 11400000, guid: fe12749224a3608408327cba3c6e44d4, type: 2}
+    - key: BARK2
+      value: {fileID: 11400000, guid: 58ed0e70019efcd419e3c3c17d11b044, type: 2}
+    - key: BARK3
+      value: {fileID: 11400000, guid: 1541ca7973cc2e74cbcb5a461e63e698, type: 2}
+    - key: BARK4
+      value: {fileID: 11400000, guid: 4395f1052b9fb1047bcde0a2d0f82f15, type: 2}
+    - key: VANENTER1
+      value: {fileID: 11400000, guid: 9d408d2e8819bda43bd78534af790a1c, type: 2}
+    - key: VANENTER2
+      value: {fileID: 11400000, guid: b8321d47837d4a94386c0c7cfd2f3113, type: 2}
+    - key: VANENTER3
+      value: {fileID: 11400000, guid: b73dccfca958b514a8db36bce3e34479, type: 2}
+    - key: VANEXIT
+      value: {fileID: 11400000, guid: 2eadbe08ccc38374c9b1bfa8fc9162d2, type: 2}
+    - key: TRASHCAN1
+      value: {fileID: 11400000, guid: 05b4a5fe62f007141bb432ac527aea6b, type: 2}
+    - key: TRASHCAN2
+      value: {fileID: 11400000, guid: caa0a1d8707745c43a82a453e7eced93, type: 2}
+    - key: TRASHCAN3
+      value: {fileID: 11400000, guid: d2ceb6d91d7466f47b5c103365dfa591, type: 2}
+    - key: TRASHCAN4
+      value: {fileID: 11400000, guid: 0a827c92e259a0244a67faf7085a1d6f, type: 2}
+    - key: TRAITORACTIVATED
+      value: {fileID: 11400000, guid: d1b8d83ca2d99854cb2184aac6f8e3ab, type: 2}
+    - key: TRAITORCLEAR
+      value: {fileID: 11400000, guid: b95c0d4b81558d541b25bd27f6e34600, type: 2}
+    - key: LOCKIN1
+      value: {fileID: 11400000, guid: 99f7e982c524a144fb9eb68a4ad0fba5, type: 2}
+    - key: LOCKIN2
+      value: {fileID: 11400000, guid: e7d17edad6d18c54b8987d53d28a4b4c, type: 2}
+    - key: LOCKIN3
+      value: {fileID: 11400000, guid: 700d37cc352b54c4ab6427c70f5294fd, type: 2}
+    - key: LOCKIN4
+      value: {fileID: 11400000, guid: 9fc17bc4638a5474b90cecf40dcfe8af, type: 2}
+    - key: LOCKIN5
+      value: {fileID: 11400000, guid: 0727aa5b36fa6704289debe186518f90, type: 2}
+    - key: LOCKIN6
+      value: {fileID: 11400000, guid: a915ca085781b32479b126cec5fe0cbd, type: 2}
+    - key: LOCKIN7
+      value: {fileID: 11400000, guid: 8f351046b8ca0414a81cca38c7156449, type: 2}
+    - key: LOCKIN8
+      value: {fileID: 11400000, guid: 8a4540e4d2297b24c809fe086eb2299e, type: 2}
+    - key: CAMERAMINIGAMEINTRO
+      value: {fileID: 11400000, guid: 2eb55b70d802bf440afce9fef7e3d196, type: 2}
+    - key: EATMINIGAMEINTRO
+      value: {fileID: 11400000, guid: 2f68b985a0471194baf15c8ae2d96d39, type: 2}
+    - key: SAFEMINIGAMEINTRO
+      value: {fileID: 11400000, guid: 1d3ceef7e73715b48b7acda91751fa13, type: 2}
+    - key: HIDDENSTAR1
+      value: {fileID: 11400000, guid: aeb8084162086b44497de965b61bf443, type: 2}
+    - key: HIDDENSTAR2
+      value: {fileID: 11400000, guid: be311ad6cef479945b1a19c464d2ac74, type: 2}
+    - key: HIDDENSTAR3
+      value: {fileID: 11400000, guid: 8381c735931571c409dd9af045f0029c, type: 2}
+    - key: HIDDENSTAR4
+      value: {fileID: 11400000, guid: 53a6977f475fa1f4094ff6ddee6748f6, type: 2}
+    - key: HIDDENSTAR5
+      value: {fileID: 11400000, guid: 01eb122ee6a166f418a65a61b67e4fc0, type: 2}
+    - key: MINIGAMECOUNTDOWNGO
+      value: {fileID: 11400000, guid: d51bc4d0d04a9004cb2bb8791112bd3e, type: 2}
+    - key: MINIGAMECOUNTDOWNTICK
+      value: {fileID: 11400000, guid: a0874674f5ecac04abbc443cccb255fe, type: 2}
+    - key: LastTurnVO
+      value: {fileID: 11400000, guid: 7ea382c03fb4b4445a5df81afd154f16, type: 2}
+    - key: MINIGAMEMUSIC
+      value: {fileID: 11400000, guid: ed37db8a15e3d5048a7af40f1348f2eb, type: 2}
+    - key: JAILSWITCH
+      value: {fileID: 11400000, guid: 8c0ff723ccc3b564999befccd6d162e6, type: 2}
+    - key: COUNTDOWN10SEC
+      value: {fileID: 11400000, guid: 412d9f856dbad5b4da7b8cf3170f4b66, type: 2}
+    - key: COUNTDOWN20SEC
+      value: {fileID: 11400000, guid: a352c121fb5d87e43828cdbf0ef1fc3f, type: 2}
+    - key: PLAYEREXIT
+      value: {fileID: 11400000, guid: 600c00472a1d48945844b75c49ac6e9c, type: 2}
+    - key: COLLECTSTAR2
+      value: {fileID: 11400000, guid: ac9e38bc62a76e842893ce4c1044e29c, type: 2}
+    - key: LOSESTAR
+      value: {fileID: 11400000, guid: 7a9b4f48aea17aa479a6fa63619a26a3, type: 2}
+    - key: LEFTTOYBEHIND
+      value: {fileID: 11400000, guid: f52c94696c92fe743bc45640e5835c79, type: 2}
+    - key: HEISTEND_FIRST
+      value: {fileID: 11400000, guid: bb4c7b3dd7f5c964cb6b4875f1fc33fb, type: 2}
+    - key: HEISTEND_START
+      value: {fileID: 11400000, guid: 41418d5f0da375d4ea291bcc68caf490, type: 2}
+    - key: NAMEITEM
+      value: {fileID: 11400000, guid: 884f3ccc65d771d4487064280fdd09ba, type: 2}
+    - key: HEISTEND_FLICK_1
+      value: {fileID: 11400000, guid: df6103722c629d044aa445b91e3ef1be, type: 2}
+    - key: HEISTEND_FLICK_2
+      value: {fileID: 11400000, guid: 2eb44d95bcd81ef44b06e376d86fb4c8, type: 2}
+    - key: HEISTEND_FLICK_3
+      value: {fileID: 11400000, guid: 37e8753d15b579c4cba7cd9b74c7fdd1, type: 2}
+    - key: HEISTEND_FLICK_4
+      value: {fileID: 11400000, guid: 80120e6d7a0c10f4691afc4036ca673e, type: 2}
+    - key: HEISTEND_PICKUP
+      value: {fileID: 11400000, guid: d4ed7277e4ea58446be9754596b43554, type: 2}
+    - key: HEISTEND_MUSIC
+      value: {fileID: 11400000, guid: fc849c6150ca621448a059c5e5b1c462, type: 2}
+    - key: GETSTARSVO2
+      value: {fileID: 11400000, guid: 0c3a3a74a79431a4c840fed6b23ba2fa, type: 2}
+    - key: GETSTARSVO3
+      value: {fileID: 11400000, guid: 9a2d533856e0b2e46ba86fe971fe1b6c, type: 2}
+    - key: VANHONK
+      value: {fileID: 11400000, guid: d25b6b70041b37e4b8e4a696de0727d6, type: 2}
+    - key: STOREBELL
+      value: {fileID: 11400000, guid: 6632a85cfc9858f449e837034f8aaeec, type: 2}
+    - key: VENDINGMACHINEHIT
+      value: {fileID: 11400000, guid: 3dc5936a1573df140aa9b3073467fd04, type: 2}
+    - key: MOVINGDAYVO
+      value: {fileID: 11400000, guid: e15386503131b4e4e86a6f291394e4b7, type: 2}
+    - key: STORYBEAT
+      value: {fileID: 11400000, guid: 2091754f58774c8419c4829ccc795c0f, type: 2}

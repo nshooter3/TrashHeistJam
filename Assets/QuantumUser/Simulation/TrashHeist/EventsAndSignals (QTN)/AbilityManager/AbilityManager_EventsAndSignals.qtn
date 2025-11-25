@@ -1,0 +1,36 @@
+//-----------ABILITY-----------
+synced event SetPlayerAbility : PlayerEvent
+{
+    Ability abilityEffect;
+}
+
+signal SetPlayerAbility(player_ref player, Ability abilityEffect);
+
+synced event OnPlayerAbilityChanged : PlayerEvent
+{
+    Ability newAbility;
+}
+
+signal OnPlayerAbilityChanged(player_ref player, Ability newAbility);
+
+synced event OnPlayerSelectedAbilityChanged : PlayerEvent
+{
+    Ability newAbility;
+}
+
+signal OnPlayerSelectedAbilityChanged(player_ref player, Ability newAbility);
+
+synced event OnAllPlayerAbilitiesSelected
+{
+}
+
+signal OnAllPlayerAbilitiesSelected();
+
+synced event OnShowAbilityOptions
+{
+    Ability option1;
+    Ability option2;
+    Ability option3;
+}
+
+signal OnShowAbilityOptions(Ability option1, Ability option2, Ability option3);

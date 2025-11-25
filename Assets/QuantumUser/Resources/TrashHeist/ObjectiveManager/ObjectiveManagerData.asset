@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7f09cd8f8166854a9feca75f3122d7a, type: 3}
+  m_Name: ObjectiveManagerData
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Resources/TrashHeist/ObjectiveManager/ObjectiveManagerData
+    Guid:
+      Value: 500866983188320085
+  canTriggerMinigames: 1
+  chanceToTriggerMinigame:
+    RawValue: 0
+  minigames:
+  - {fileID: 11400000, guid: f2419491c979d1a4cb5f7a741726bb40, type: 2}

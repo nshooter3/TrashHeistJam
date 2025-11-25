@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-7649366384457165087
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 9
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NewRoach
+  m_Shader: {fileID: -6465566751694194690, guid: b06e871d3acbed44795ebfc553fbdbe1, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseColor_Texture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2DLOD_227ca6e471024edfbf6bcf1222f96694_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 88c2d727c0f00cc41be29d1dfc3222a5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_8d42804403b24a5b95bfe5259b328fed_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: e888d9283b5090440b686cf203c3b17b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ScreenSpace_Texture:
+        m_Texture: {fileID: 2800000, guid: c5907e21d84958947b66134e12739dc1, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ShaderMask_Texture:
+        m_Texture: {fileID: 2800000, guid: 4efd3aeb39cd20e48a90b62bdd7fa886, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BoolDarken: 0.15
+    - _Bool_Darken: 0.2
+    - _BumpScale: 1
+    - _CastShadows: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _Halftone_Shift_Edge: 1.07
+    - _IsDarkened: 0
+    - _Lambertian_Shading_Contrast: 5
+    - _Lambertian_Shading_Shift_Edge: 0.94
+    - _Lambertian_Shading_Wrap_Value: 1
+    - _Main_Body_Color_Edge_Shift: 0
+    - _Main_Body_Color_Max_Edge: 1.14
+    - _Main_Body_Color_Min_Edge: 0.05
+    - _Metallic: 0
+    - _Mouth_Color_Edge_Shift: 0
+    - _Mouth_Color_Max_Edge: 1
+    - _Mouth_Color_Min_Edge: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RECEIVE_ADDITIONAL_LIGHTS: 0
+    - _RECEIVE_MAIN_LIGHT: 0
+    - _ReceiveShadows: 1
+    - _Rotate_Lambertian_Shading_Source: 11
+    - _ScreenSpace_Scrolling_Tex_Contrast: 3.89
+    - _ScreenSpace_Scrolling_Tex_Power: 2.9
+    - _ScreenSpace_Scrolling_Tex_Scroll_Frequency: 0.75
+    - _ScreenSpace_Scrolling_Tex_Tiling: 1.35
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _TEMPOPACITYMIXER: 0.325
+    - _Transparency_Base_Alpha: 1
+    - _Transparency_Fresnel_Contrast: 5
+    - _Transparency_Fresnel_Contribution: 0.65
+    - _Transparency_Fresnel_Power: 1.65
+    - _Transparency_Fresnel_Rotation: 165
+    - _Two_Way_Lambertian_Shading_Strength: 0
+    - _VC_B_Channel_Mask_Contrib: 1
+    - _VC_G_Channel_Mask_Contrib: 1
+    - _VC_R_Channel_Mask_Contrib: 1
+    - _Vert_JItter_Distance_Divisor: 3
+    - _Vertex_JItter_Size: 0.035
+    - _Vertex_Jitter_Strength: 0.2
+    - _WorkflowMode: 1
+    - _ZTest: 4
+    - _ZWrite: 1
+    - _ZWriteControl: 1
+    - _temp_edge_shifter: 1.25
+    - _temp_edge_shifter_1: -0.14
+    m_Colors:
+    - _Additional_Lights_Shadow_Color_Alpha_is_Intensity: {r: 1, g: 0, b: 0, a: 0.8862745}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor_Mult_Color_Alpha_is_Intensity: {r: 0.34509802, g: 0.77647066, b: 0.25490195, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _Lambertian_Shading_Color_Alpha_is_Intensity: {r: 0, g: 0, b: 0, a: 0.4392157}
+    - _Main_Body_Color: {r: 1, g: 1, b: 1, a: 0.99215686}
+    - _Main_Light_Color_Alpha_is_Intensity: {r: 0, g: 0, b: 0, a: 0}
+    - _Mouth_Color: {r: 0.78, g: 0.21686096, b: 0.2486125, a: 1}
+    - _ScreenSpace_Scrolling_Tex_Color_Opacity_Included: {r: 0, g: 0, b: 0, a: 0}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+    - _TEMP_EDGE_SHIFTER: {r: 0.76, g: 0.79, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
